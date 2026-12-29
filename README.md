@@ -5,8 +5,8 @@ NeuroImaging Engineer (ML & software) at Washington University in St. Louis · b
 
 **What I've shipped**
 
-- **[Maxim / pymaxim](https://github.com/dennys246/Maxim)**: LLM agent harness with persistent memory and drives; every release since 1.0 ships pre-registered, ablation-controlled evals. `pip install pymaxim` · [docs](https://pymaxim.bio) · ~13K PyPI downloads
-- **[HRfunc](https://github.com/dennys246/HRfunc)**: fNIRS hemodynamic-response modeling toolkit; 22 releases, ~18K PyPI downloads. First-author paper in [*Neurophotonics* (2025)](https://doi.org/10.1117/1.NPh.13.S1.S17801)
+- **[Maxim / pymaxim](https://github.com/dennys246/Maxim)**: LLM agent harness with persistent memory and drives; every release since 1.0 ships pre-registered, ablation-controlled evals. `pip install pymaxim` · [docs](https://pymaxim.bio) · ~21.6K PyPI downloads
+- **[HRfunc](https://github.com/dennys246/HRfunc)**: fNIRS hemodynamic-response modeling toolkit; 22 releases, ~20K PyPI downloads. First-author paper in [*Neurophotonics* (2025)](https://doi.org/10.1117/1.NPh.13.S1.S17801)
 - **[snowGAN](https://github.com/RMDig/snowGAN)**: generative models for snowpack imagery, trained on the [Rocky Mountain Snowpack dataset](https://huggingface.co/datasets/RMDig/rocky_mountain_snowpack) I collected (4,040 samples, 40K+ downloads)
 
 **What I'm working on**
